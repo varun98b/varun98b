@@ -19,7 +19,7 @@
 
 ### 🌟 **Professional Experience**  
 #### **Data Engineer**  
-**Databricks**  
+**Chase Cost Management**  
 *Jan 2024 – Present | Remote, USA*  
 - Designed and implemented advanced data pipelines that processed large datasets, enhancing operational efficiency by 35%, enabling faster decision-making across 5+ departments.  
 - Deployed cloud-based data solutions using **AWS** and **Azure**, reducing data retrieval times by 30% and benefiting 500+ users.  
