@@ -49,5 +49,5 @@
 ### 📫 **Connect with me**  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Varun%20Kumar-blue)](https://www.linkedin.com/in/varun-kumar-bhogoju/)  
 [![GitHub](https://img.shields.io/badge/GitHub-varun98b-lightgrey)](https://github.com/varun98b)  
-📧 **Email**: [varun.98b@gmail.com](mailto:varun.98b@gmail.com)
+
 
